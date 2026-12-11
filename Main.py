@@ -1,6 +1,7 @@
 
 # Keyboard Monitoring Simulator
-# Nkosazana Mabaso
+# Author: Nkosazana Mabaso
+# Copyright (c) 2026 Nkosazana Mabaso
 
 import sys
 
