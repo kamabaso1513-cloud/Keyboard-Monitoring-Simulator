@@ -41,10 +41,10 @@ This simulator only monitors keyboard events occurring inside its own text input
    pip install PyQt5
    ```
 
-3. Ensure `main.py` and `image.jpg` are in the same directory.
+3. Ensure `Main.py` and `image.jpg` are in the same directory.
 4. Run the application:
 
    ```bash
-   python main.py
+   python Main.py
    ```
 
